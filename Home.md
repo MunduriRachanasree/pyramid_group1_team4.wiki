@@ -2,6 +2,7 @@ Welcome to the pyramid_group1_team4 wiki!
 
 User Requirements: 1) Viewing student profile 
                    2) Commenting on student’s profile
+                   3) Login and Logout correctly
 
 Developer Requirements: 1) Student database connection
                         2) Front end to view student profile 
